@@ -2,7 +2,7 @@
 tags:
   - Obsidian
 ---
-A **Collection** is a [[README#Obsidian Community Plugins|Dataview]] table that collects all files that **have a tag and a dataview table**
+A **Collection** is a [[index#Obsidian Community Plugins|Dataview]] table that collects all files that **have a tag and a dataview table**
 
 This page is a collection of collections.
 

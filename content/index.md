@@ -7,6 +7,9 @@ This vault stores all notes related to Wes' Educational YouTube resources. This 
 - Resources used for YouTube videos
 - The scripts / Slides from the YouTube videos
 
+This site was built using [Quartz](https://quartz.jzhao.xyz/) 
+- Dataview queries are manually rendered with [Dataview Publisher](https://github.com/udus122/dataview-publisher) before a publish
+
 # Vault Structure
 
 ## Folders

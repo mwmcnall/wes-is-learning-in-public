@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"b06c3785da8ef5e8","type":"text","text":"[[Qlik Tutorial - Combining Multiple Years of Data|Combining Multiple Years of Data]]","x":320,"y":-8,"width":300,"height":113},
+		{"id":"5d8ef3e2ff5c4eda","type":"text","text":"[[Qlik Tutorial - Working with Fiscal Years and Fiscal Periods in Qlik|Working with Fiscal Years and Fiscal Periods in Qlik]]\n- FY FP INLINE Table Creation","x":270,"y":200,"width":400,"height":254},
+		{"id":"171d74570bd8faa5","type":"text","text":"[[Qlik Tutorial - For Loop|For Loop]]\n- First Tutorial\n- Simple introduction\n- Good way to practice structure and writing","x":280,"y":-460,"width":380,"height":199},
+		{"id":"be06fa4d8d7233ec","type":"text","text":"[[Qlik Tutorial - When to use Subroutines|When to use Subroutines]]","x":-400,"y":-33,"width":380,"height":50},
+		{"id":"6db14a652347aac0","type":"text","text":"[[Qlik Tutorial - QVDs|QVDs]]","x":-210,"y":83,"width":190,"height":57},
+		{"id":"64cb89f93aba9ec3","type":"text","text":"[[Qlik Tutorial - Generating INLINE Tables|Generating INLINE Tables]]\n- Good for 'fake data'\n- Good for iteration\n- Explanation of AutoGenerate()","x":-424,"y":177,"width":404,"height":300},
+		{"id":"965a862da8a295ed","type":"text","text":"[[Qlik Tutorial - Iterating Over Fiscal Year Fiscal Periods in Qlik|Iterating Over Fiscal Year Fiscal Periods in Qlik]]\n- End goal we are working towards.","x":150,"y":600,"width":640,"height":200},
+		{"id":"053f17727e349ee2","type":"text","text":"[[Qlik Tutorial - Multiple For Loops|Loading Multiple Tables in a For Loop]]","x":296,"y":-160,"width":349,"height":54}
+	],
+	"edges":[
+		{"id":"79e7e265abc97b0c","fromNode":"053f17727e349ee2","fromSide":"bottom","toNode":"b06c3785da8ef5e8","toSide":"top"},
+		{"id":"016763576b1453fa","fromNode":"b06c3785da8ef5e8","fromSide":"bottom","toNode":"5d8ef3e2ff5c4eda","toSide":"top"},
+		{"id":"067d68dac73ad43f","fromNode":"5d8ef3e2ff5c4eda","fromSide":"bottom","toNode":"965a862da8a295ed","toSide":"top"},
+		{"id":"af2554150c97402b","fromNode":"171d74570bd8faa5","fromSide":"bottom","toNode":"053f17727e349ee2","toSide":"top"},
+		{"id":"b686753ceeffe095","fromNode":"be06fa4d8d7233ec","fromSide":"right","toNode":"b06c3785da8ef5e8","toSide":"left"},
+		{"id":"776dddde1451ecd5","fromNode":"6db14a652347aac0","fromSide":"right","toNode":"b06c3785da8ef5e8","toSide":"left"},
+		{"id":"b2993574e555fa27","fromNode":"64cb89f93aba9ec3","fromSide":"right","toNode":"5d8ef3e2ff5c4eda","toSide":"left"}
+	]
+}

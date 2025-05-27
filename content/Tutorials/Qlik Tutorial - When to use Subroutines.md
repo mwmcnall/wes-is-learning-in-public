@@ -9,35 +9,28 @@ aliases:
   - When to use Subroutines
   - WES_0003
 TutorialID: WES_0003
-url:
+url: 
+draft: "true"
 ---
 TODO:
 - [ ] Talk about INCLUDE with Qlik
 
 ---
-# When to use Subroutines
-
-[[Qlik Subroutines|Subroutine]]s:
-- Keep your code DRY
-	- [[DRY - Don't Repeat Yourself]]
-- Solve a problem ONCE
-	- [[SRP - Single Responsibility Principle]]
-- Can take in parameters
-- Can 'return' values by assigning variables in Qliks global memory
-
----
 
 # When to Use Subroutines in Qlik
 
+note: Hi hello and happy time zone, my name is Wes, and welcome to the how's the whys and the when to use Subroutines in Qlik.
+
+---
 ## Introduction
 
 This Lesson covers:
-- What subroutines are in Qlik and their basic syntax
-- How we can abstract repetitive logic
-- Practical use cases
-- Using Qlik's global variables as "return values" from subroutines
+- How subroutines work in Qlik and their basic syntax
+- Some practical use cases 
 
-note: Hi hello and happy timezone, my name is Wes, and welcome to the hows the whys and the when to use Subroutines in Qlik. If you find yourself re-using code within multiple sections of your app or sharing code between multiple apps, then subroutines should become a friend of ours, so let's invite them to the party
+- [ ] Look up emojis to use here
+
+note:  [Read Lesson] If you find yourself re-using code within multiple sections of your app or sharing code between multiple apps, then subroutines are the next dart we should throw at the board, I'll show you how to not hit the wall with them
 
 ---
 
@@ -62,15 +55,31 @@ note: In Qlik, a subroutine is a named block of script that can be called from e
 
 ## Subroutine Characteristics
 
-Subroutines in Qlik have some important characteristics to understand:
+- Must be defined before they are called
+- Can access and modify global variables
+- Don't directly return values
+	- Can set global variables as "return values"
+- Can contain almost any valid Qlik script code
 
-1. They must be defined before they are called
-2. They can access and modify global variables
-3. They don't accept parameters in the traditional sense
-4. They don't directly return values (but can set global variables as "return values")
-5. They can contain almost any valid Qlik script code
+note: Subroutines have plenty of wonderful characteristics [Read list]
 
-Let's look at a simple example:
+---
+# WHY do we care?
+
+[[Qlik Subroutines|Subroutine]]s:
+- Keep your code DRY
+	- [[DRY - Don't Repeat Yourself]]
+- Solve a problem ONCE
+	- [[SRP - Single Responsibility Principle]]
+- Can take in parameters
+- Can 'return' values by assigning variables in Qliks global memory
+
+note: But WHY do we care? Subroutines, just like methods and functions in other languages, allow our code to contain multitudes. They allow us to not repeat ourselves, to solve a problem only once, to handle parameters, return values, and to not repeat ourselves. I attended a lunch and learn tutorial about Qlik Subroutines at my current job a few months back and when the audience was polled, "What are use cases for subroutines?" I was the only person in chat who typed something. So let's walk through some simple examples where we can utilize this power
+
+
+---
+
+### 1.1 - Simple Example
 
 ```
 SUB AddTimestamp
@@ -82,74 +91,93 @@ END SUB
 CALL AddTimestamp;
 ```
 
-With this subroutine defined, we can add timestamps throughout our script without repeating the code.
+note: This is a simple example of possibilities, we can add a timestamp wherever we want in our code. With this subroutine defined, we can add timestamps throughout our script with a single line of code
 
 ---
 
-## Use Case 1: Abstracting a Loop with a Subroutine (3:30)
+## 1.2a -  Abstracting a Loop with a Subroutine
 
-One of the most powerful uses for subroutines is abstracting complex or repetitive operations, like loops. Let's look at a real-world example.
-
-Imagine you frequently need to process quarterly data files across different regions. Instead of writing similar loops multiple times, you can abstract this into a subroutine:
 
 ```
-// Define the subroutine
-SUB LoadQuarterlyData(vRegion, vYear)
-    // Use variables that were set before calling the subroutine
-    
-    FOR vQuarter = 1 TO 4
-        // Format with leading zeros
-        LET vQuarterPadded = NUM($(vQuarter), '00');
-        
-        // Construct filename
-        LET vFileName = '$(vRegion)_$(vYear)_Q$(vQuarterPadded).csv';
-        TRACE Processing file: $(vFileName);
-        
-        IF FileSize('lib://Data/$(vFileName)') > 0 THEN
-            [$(vRegion)_$(vYear)_Q$(vQuarter)]:
-            LOAD
-                Date,
-                Product,
-                Amount,
-                '$(vRegion)' AS Region,
-                $(vYear) AS Year,
-                $(vQuarter) AS Quarter
-            FROM [lib://Data/$(vFileName)]
-            (txt, embedded labels, delimiter is ',');
-            
-            TRACE Loaded $(NoOfRows('$(vRegion)_$(vYear)_Q$(vQuarter)')) rows;
-        ELSE
-            TRACE File $(vFileName) not found, skipping...;
-        ENDIF
-    NEXT
-END SUB
+SUB LoadRegionYearData(mRegion, mYear)
+	/*
+	Loads Region Year Data
+	
+	Args:
+	- mRegion: A region, North, South, East, or West
+	- mYear: A Year in the format of yyyy
+	*/
 
+	// Construct filename
+	LET vFileName = '$(mRegion)_$(mYear).csv';
+	TRACE Processing file: $(vFileName);
+	
+	IF FileSize('lib://Data/$(vFileName)') > 0 THEN
+		[$(mRegion)_$(mYear)]:
+		LOAD
+			Date,
+			Product,
+			Amount,
+			'$(mRegion)' AS Region,
+			$(mYear) AS Year,
+		FROM [lib://Data/$(vFileName)]
+		(txt, embedded labels, delimiter is ',');
+		
+		TRACE Loaded $(NoOfRows('$(mRegion)_$(mYear)')) rows;
+	ELSE
+		TRACE File $(vFileName) not found, skipping...;
+	ENDIF
+	
+END SUB
+```
+
+note: Obsidian Advanced slides doesn't love when I'm code-verbose so let's take this over to [Qlik, RECORDING BREAK]. We can take a problem where nested for loops could be the solution and abstract some elements. Subroutines, like all code, are infinitely customizable, but having a controlled space for code that we may want debug, re-use, easily share, easily document; all these are skills that make us more desirable as developers than we already are.
+
+---
+
+## 1.2b
+
+```
 // Now we can call this subroutine multiple times
 // First, set the variables
 LET vRegion = 'North';
 LET vYear = 2023;
-CALL LoadQuarterlyData;  // Process North region
+CALL LoadRegionYearData(vRegion, vYear); 
 
+// Process South region
 LET vRegion = 'South';
 LET vYear = 2023;
-CALL LoadQuarterlyData;  // Process South region
+CALL LoadRegionYearData(vRegion, vYear);  
 
+// Process West region from previous year
 LET vRegion = 'West';
 LET vYear = 2022;
-CALL LoadQuarterlyData;  // Process West region from previous year
+CALL LoadRegionYearData(vRegion, vYear);  
 ```
 
-Notice how we've encapsulated all the loop logic in one place. If we need to modify how quarterly data is processed, we only need to update the subroutine once, and all calls to it will use the updated logic.
-
-This approach also makes our main script much cleaner and easier to follow, as the detailed implementation is hidden within the subroutine.
+note: So let's play around with this, a new toy in our toolbox needs some mileage. So close your eyes, imagine you're at a corporate meeting with lots of people in suits who stare at excel files and emails about excel files all day, and you tell them you can easily process all their business reports Instead of writing similar loops multiple times, we can abstract this into a subroutine: If we need to update the logic we only update logic in a single location, the subroutine, and all calls to it will use this updated logic. Isn't that neat [Run Code]
 
 ---
 
-## Use Case 2: Assigning "Return Values" Using Global Variables (5:30)
+## 1.3a - Assigning "Return Values" Using Global Variables
 
-While Qlik subroutines don't have formal return values like functions in other languages, we can simulate this functionality using Qlik's global variable scope.
+```
+// Load some sales data
+SalesData:
+LOAD * INLINE [
+    Date, Product, Sales
+    2023-01-15, Widget A, 1500
+    2023-01-18, Widget B, 2300
+    2023-01-22, Widget C, 1800
+    2023-01-25, Widget A, 1650
+];
+```
 
-Let's create a subroutine that performs calculations and "returns" the results through global variables:
+note: [Slides] Let's load up some test data to play around with another subroutine feature we can implement. While Qlik subroutines don't have formal return values like functions in other languages, we can simulate this functionality using Qlik's global variable scope. Let's create a subroutine that performs calculations and "returns" the results through global variables
+
+---
+
+## 1.3b
 
 ```
 // Define a subroutine to calculate sales metrics
@@ -172,15 +200,15 @@ SUB CalculateSalesMetrics
     // These variables are now available after the subroutine call
 END SUB
 
-// Load some sales data
-SalesData:
-LOAD * INLINE [
-    Date, Product, Sales
-    2023-01-15, Widget A, 1500
-    2023-01-18, Widget B, 2300
-    2023-01-22, Widget C, 1800
-    2023-01-25, Widget A, 1650
-];
+```
+
+note: [Qlik, RECORDING BREAK] We're going to write a subroutine SO full of good practices. The end goal of this subroutine is to have a number of different metrics that we could want to know about all of our sales. We need to correctly handle whether or not there is sales data, and then define those data aggregations
+
+---
+
+## 1.3c
+
+```
 
 // Call the subroutine to calculate metrics
 CALL CalculateSalesMetrics;
@@ -196,15 +224,11 @@ ELSE
 ENDIF
 ```
 
-This pattern effectively simulates return values from our subroutine. It's important to initialize the "return" variables at the beginning of the subroutine to ensure they're cleared from any previous calls.
+note: This pattern effectively simulates return values from our subroutine. It's important to initialize the "return" variables at the beginning of the subroutine to ensure they're cleared from any previous calls.
 
 ---
 
-## Use Case 3: Creating Reusable Data Transformation Logic (7:30)
-
-Another excellent use case for subroutines is encapsulating complex data transformation logic that you might need to apply to multiple tables.
-
-For example, let's create a subroutine that standardizes date formats across tables:
+## 1-4 - Creating Reusable Data Transformation Logic 
 
 ```
 // Define a subroutine to standardize date fields
@@ -256,89 +280,21 @@ CALL StandardizeDateFields;
 TRACE Processed $(vProcessedRows) rows in Purchases table;
 ```
 
-This approach allows us to apply the same transformation logic to multiple tables without duplicating code.
+note: [Slides] We can abstract data transformation logic that may needed to be applied to multiple tables. We can create a subroutine to standardize date formats across tables, which can be done without copy-pasting code [Qlik, RECORDING BREAK]
 
 ---
 
-## Best Practices and Common Pitfalls (9:00)
+## S-1 Subroutine Documentation
 
-Before we conclude, let's review some best practices and common pitfalls when working with subroutines in Qlik:
+- [ ] Create subroutine documentation for example subroutines within this video, type them out for the video
 
-**Best Practices:**
-
-1. **Clear Documentation**: Always add comments to explain what your subroutine does, what variables it expects, and what "return values" it sets.
-
-```
-//===================================================
-// Subroutine: ProcessDataFile
-// Purpose: Loads and processes data from CSV files
-// Expects: 
-//   - vFileName: Full path to the file
-//   - vTableName: Target table name
-// Returns:
-//   - vRowCount: Number of rows processed
-//   - vStatus: 'Success' or error message
-//===================================================
-SUB ProcessDataFile
-    // Subroutine code here
-END SUB
-```
-
-2. **Initialize Variables**: Always initialize "return" variables at the start of the subroutine.
-    
-3. **Error Handling**: Include error handling in your subroutines to make them more robust.
-    
-
-```
-SUB LoadDataFile
-    // Initialize return values
-    SET vStatus = 'Failed';
-    SET vErrorMsg = '';
-    
-    // Check if file exists
-    IF FileSize('$(vFileName)') = 0 THEN
-        LET vErrorMsg = 'File not found: $(vFileName)';
-        EXIT SUB;
-    ENDIF
-    
-    // Try to load the file
-    $(vTableName):
-    LOAD * FROM [$(vFileName)]
-    (txt, embedded labels, delimiter is ',');
-    
-    // Check if load was successful
-    IF NoOfRows('$(vTableName)') > 0 THEN
-        LET vStatus = 'Success';
-    ELSE
-        LET vErrorMsg = 'No data loaded from file';
-    ENDIF
-END SUB
-```
-
-**Common Pitfalls:**
-
-1. **Variable Scope**: Remember that all variables in Qlik are global. Avoid using generic variable names that might conflict with other parts of your script.
-    
-2. **Nested Subroutines**: While you can call one subroutine from another, be cautious about deep nesting, as it can make debugging difficult.
-    
-3. **Table Context**: Be aware that Qlik's resident loads and joins depend on the current table context. If your subroutine manipulates tables, it might affect operations after the subroutine call.
+note: As developers we hold so much knowledge inside of us, it is our duty to share this internal dialogue with others. For they can learn our assumptions, the input we assumed our subroutine would take when we designed it, and the output we assumed it would return if given the correct input. The style for your docstring isn't as important as your consistency that you use for all your subroutines in your code. Remember, documentation isn't just for current you and current co-workers, it's for future you.
 
 ---
+## Conclusion
 
+- If you're copy-pasting code routinely, consider subroutines
+- Even if subroutines can't 'return' variables, we have global variables as a workaround
+- Write documentation that tells of your assumptions
 
-
----
-## Conclusion (10:30)
-
-In this tutorial, we've explored when and how to use subroutines in Qlik:
-
-- We've seen how subroutines can abstract complex logic like loops, making your scripts more maintainable
-- We've learned how to simulate return values using Qlik's global variables
-- We've explored practical examples of reusable data transformation logic
-- And we've covered best practices and common pitfalls to watch out for
-
-Subroutines are powerful tools for organizing your Qlik scripts, especially as they grow in complexity. They promote code reuse, improve readability, and make maintenance easier by centralizing common operations.
-
-When should you use subroutines? Consider them whenever you find yourself repeating similar code blocks, when you need to perform the same operation on multiple tables or files, or when you want to break down complex scripts into more manageable pieces.
-
-I hope this tutorial has given you a clear understanding of how to leverage subroutines in your Qlik scripts. Thank you for watching, and happy scripting!
+note: Wow subroutines are so neat and make our code very readable, [Read Slide]. Thank you for watching,I hope all recursive methods you write find no infinite loops. This presentation was made using Obsidian's Advanced Slides, and my Obsidian Vault with all my notes will be available in the description

@@ -6,12 +6,22 @@ tags:
 ---
 Used within Qlik Scripting to iterate over values
 
+%% DATAVIEW_PUBLISHER: start
 ```dataview
 TABLE
 FROM #Qlik/Script/Loops 
 SORT file.name
 ```
+%%
 
+| File                                                                                                                     |
+| ------------------------------------------------------------------------------------------------------------------------ |
+| [[Resources/Qlik/Qlik Examples - Iterating Over a List of Strings.md\|Qlik Examples - Iterating Over a List of Strings]] |
+| [[Resources/Qlik/Qlik Loops - For Loop.md\|Qlik Loops - For Loop]]                                                       |
+| [[Tutorials/Qlik Tutorial - For Loop.md\|Qlik Tutorial - For Loop]]                                                      |
+| [[Tutorials/Qlik Tutorial - Multiple For Loops.md\|Qlik Tutorial - Multiple For Loops]]                                  |
+
+%% DATAVIEW_PUBLISHER: end %%
 ### Loop
 
 Do.... Loop

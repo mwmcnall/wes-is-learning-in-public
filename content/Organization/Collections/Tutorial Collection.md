@@ -3,7 +3,7 @@ tags:
   - Collection
 ---
 A [[Collection]] of Tutorials
-ddd
+
 %% DATAVIEW_PUBLISHER: start
 ```dataview
 TABLE
@@ -19,3 +19,4 @@ SORT file.name
 | [[Tutorials/Qlik Tutorial - When to use Subroutines.md\|Qlik Tutorial - When to use Subroutines]] |
 
 %% DATAVIEW_PUBLISHER: end %%
+

@@ -6,11 +6,23 @@ tags:
 ---
 A [[Collection]] of Qlik Variables
 
+%% DATAVIEW_PUBLISHER: start
 ```dataview
 TABLE
 FROM #Qlik/Variables 
 SORT file.name
 ```
+%%
+
+| File                                                                                     |
+| ---------------------------------------------------------------------------------------- |
+| [[Resources/Qlik/Qlik Dollar-Sign-Expansion.md\|Qlik Dollar-Sign-Expansion]]             |
+| [[Resources/Qlik/Qlik Error Variables.md\|Qlik Error Variables]]                         |
+| [[Resources/Qlik/Qlik Value Handling Variables.md\|Qlik Value Handling Variables]]       |
+| [[Resources/Qlik/Qlik Variable Naming Conventions.md\|Qlik Variable Naming Conventions]] |
+| [[Resources/Qlik/Qlik Variables - ErrorMode.md\|Qlik Variables - ErrorMode]]             |
+
+%% DATAVIEW_PUBLISHER: end %%
 
 [[Qlik]] **Variables** are data type agnostic! Dynamically typed. This includes expressions that we can expand
 

@@ -2,7 +2,7 @@
 tags:
   - MetaCollection
 ---
-A [[Meta-Collection]] of [[Qlik]] information
+A [[Meta-Collection]] of [[_Areas/Qlik/Qlik]] information
 
 %% DATAVIEW_PUBLISHER: start
 ```dataview
@@ -16,13 +16,13 @@ SORT file.name
 | File                                                                                                             |
 | ---------------------------------------------------------------------------------------------------------------- |
 | [[Organization/Collections/Qlik/Qlik Collection.md\|Qlik Collection]]                                            |
-| [[Resources/Qlik/Qlik Loops.md\|Qlik Loops]]                                                                     |
-| [[Resources/Qlik/Qlik Meta Subroutine Categories.md\|Qlik Meta Subroutine Categories]]                           |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Loops\|Qlik Loops]]                                                                     |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Meta Subroutine Categories\|Qlik Meta Subroutine Categories]]                           |
 | [[Organization/Collections/Qlik/Qlik Script Collection.md\|Qlik Script Collection]]                              |
-| [[Resources/Qlik/Qlik Subroutine Category - Dates and Time.md\|Qlik Subroutine Category - Dates and Time]]       |
-| [[Resources/Qlik/Qlik Subroutine Category - Fiscal Periods.md\|Qlik Subroutine Category - Fiscal Periods]]       |
-| [[Resources/Qlik/Qlik Subroutine Category - Table Information.md\|Qlik Subroutine Category - Table Information]] |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine Category - Dates and Time\|Qlik Subroutine Category - Dates and Time]]       |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine Category - Fiscal Periods\|Qlik Subroutine Category - Fiscal Periods]]       |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine Category - Table Information\|Qlik Subroutine Category - Table Information]] |
 | [[Organization/Collections/Qlik/Qlik Subroutines Example Collection.md\|Qlik Subroutines Example Collection]]    |
-| [[Resources/Qlik/Qlik Variables.md\|Qlik Variables]]                                                             |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Variables\|Qlik Variables]]                                                             |
 
 %% DATAVIEW_PUBLISHER: end %%

@@ -16,10 +16,10 @@ SORT file.name
 
 | File                                                                         |
 | ---------------------------------------------------------------------------- |
-| [[Resources/Qlik/Qlik Dollar-Sign-Expansion.md\|Qlik Dollar-Sign-Expansion]] |
-| [[Resources/Qlik/Qlik Inline Loading.md\|Qlik Inline Loading]]               |
-| [[Resources/Qlik/Qlik Loops.md\|Qlik Loops]]                                 |
-| [[Resources/Qlik/Qlik Loops - For Loop.md\|Qlik Loops - For Loop]]           |
-| [[Resources/Qlik/Qlik Variables.md\|Qlik Variables]]                         |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Dollar-Sign-Expansion\|Qlik Dollar-Sign-Expansion]] |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Inline Loading\|Qlik Inline Loading]]               |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Loops\|Qlik Loops]]                                 |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Loops - For Loop\|Qlik Loops - For Loop]]           |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Variables\|Qlik Variables]]                         |
 
 %% DATAVIEW_PUBLISHER: end %%

@@ -15,39 +15,39 @@ SORT file.name
 
 | File                                                                                                                     |
 | ------------------------------------------------------------------------------------------------------------------------ |
-| [[Resources/Qlik/Qlik.md\|Qlik]]                                                                                         |
-| [[Resources/Qlik/Qlik Circular Reference.md\|Qlik Circular Reference]]                                                   |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik\|Qlik]]                                                                                         |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Circular Reference\|Qlik Circular Reference]]                                                   |
 | [[Organization/Collections/Qlik/Qlik Collection.md\|Qlik Collection]]                                                    |
-| [[Resources/Qlik/Qlik Data Load Editor.md\|Qlik Data Load Editor]]                                                       |
-| [[Resources/Qlik/Qlik Dollar-Sign-Expansion.md\|Qlik Dollar-Sign-Expansion]]                                             |
-| [[Resources/Qlik/Qlik Error Variables.md\|Qlik Error Variables]]                                                         |
-| [[Resources/Qlik/Qlik Examples - Iterating Over a List of Strings.md\|Qlik Examples - Iterating Over a List of Strings]] |
-| [[Resources/Qlik/Qlik Inline Loading.md\|Qlik Inline Loading]]                                                           |
-| [[Resources/Qlik/Qlik Link Table.md\|Qlik Link Table]]                                                                   |
-| [[Resources/Qlik/Qlik Loops.md\|Qlik Loops]]                                                                             |
-| [[Resources/Qlik/Qlik Loops - For Loop.md\|Qlik Loops - For Loop]]                                                       |
-| [[Resources/Qlik/Qlik Meta Subroutine Categories.md\|Qlik Meta Subroutine Categories]]                                   |
-| [[Resources/Qlik/Qlik Script.md\|Qlik Script]]                                                                           |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Data Load Editor\|Qlik Data Load Editor]]                                                       |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Dollar-Sign-Expansion\|Qlik Dollar-Sign-Expansion]]                                             |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Error Variables\|Qlik Error Variables]]                                                         |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Examples - Iterating Over a List of Strings\|Qlik Examples - Iterating Over a List of Strings]] |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Inline Loading\|Qlik Inline Loading]]                                                           |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Link Table\|Qlik Link Table]]                                                                   |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Loops\|Qlik Loops]]                                                                             |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Loops - For Loop\|Qlik Loops - For Loop]]                                                       |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Meta Subroutine Categories\|Qlik Meta Subroutine Categories]]                                   |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Script\|Qlik Script]]                                                                           |
 | [[Organization/Collections/Qlik/Qlik Script Collection.md\|Qlik Script Collection]]                                      |
-| [[Resources/Qlik/Qlik Scripting Errors.md\|Qlik Scripting Errors]]                                                       |
-| [[Resources/Qlik/Qlik Subroutine - Assert.md\|Qlik Subroutine - Assert]]                                                 |
-| [[Resources/Qlik/Qlik Subroutine - Check Log File Exists.md\|Qlik Subroutine - Check Log File Exists]]                   |
-| [[Resources/Qlik/Qlik Subroutine - Fiscal Year Fiscal Period Loop.md\|Qlik Subroutine - Fiscal Year Fiscal Period Loop]] |
-| [[Resources/Qlik/Qlik Subroutine - Get Table Column Names.md\|Qlik Subroutine - Get Table Column Names]]                 |
-| [[Resources/Qlik/Qlik Subroutine - Recent Fiscal Period.md\|Qlik Subroutine - Recent Fiscal Period]]                     |
-| [[Resources/Qlik/Qlik Subroutine - Write To Log File.md\|Qlik Subroutine - Write To Log File]]                           |
-| [[Resources/Qlik/Qlik Subroutine Category - Dates and Time.md\|Qlik Subroutine Category - Dates and Time]]               |
-| [[Resources/Qlik/Qlik Subroutine Category - Fiscal Periods.md\|Qlik Subroutine Category - Fiscal Periods]]               |
-| [[Resources/Qlik/Qlik Subroutine Category - Table Information.md\|Qlik Subroutine Category - Table Information]]         |
-| [[Resources/Qlik/Qlik Subroutines.md\|Qlik Subroutines]]                                                                 |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Scripting Errors\|Qlik Scripting Errors]]                                                       |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Assert\|Qlik Subroutine - Assert]]                                                 |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Check Log File Exists\|Qlik Subroutine - Check Log File Exists]]                   |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Fiscal Year Fiscal Period Loop\|Qlik Subroutine - Fiscal Year Fiscal Period Loop]] |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Get Table Column Names\|Qlik Subroutine - Get Table Column Names]]                 |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Recent Fiscal Period\|Qlik Subroutine - Recent Fiscal Period]]                     |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Write To Log File\|Qlik Subroutine - Write To Log File]]                           |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine Category - Dates and Time\|Qlik Subroutine Category - Dates and Time]]               |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine Category - Fiscal Periods\|Qlik Subroutine Category - Fiscal Periods]]               |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine Category - Table Information\|Qlik Subroutine Category - Table Information]]         |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutines\|Qlik Subroutines]]                                                                 |
 | [[Organization/Collections/Qlik/Qlik Subroutines Example Collection.md\|Qlik Subroutines Example Collection]]            |
-| [[Resources/Qlik/Qlik Synthetic Keys.md\|Qlik Synthetic Keys]]                                                           |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Synthetic Keys\|Qlik Synthetic Keys]]                                                           |
 | [[Tutorials/Qlik Tutorial - For Loop.md\|Qlik Tutorial - For Loop]]                                                      |
 | [[Tutorials/Qlik Tutorial - Multiple For Loops.md\|Qlik Tutorial - Multiple For Loops]]                                  |
 | [[Tutorials/Qlik Tutorial - When to use Subroutines.md\|Qlik Tutorial - When to use Subroutines]]                        |
-| [[Resources/Qlik/Qlik Value Handling Variables.md\|Qlik Value Handling Variables]]                                       |
-| [[Resources/Qlik/Qlik Variable Naming Conventions.md\|Qlik Variable Naming Conventions]]                                 |
-| [[Resources/Qlik/Qlik Variables.md\|Qlik Variables]]                                                                     |
-| [[Resources/Qlik/Qlik Variables - ErrorMode.md\|Qlik Variables - ErrorMode]]                                             |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Value Handling Variables\|Qlik Value Handling Variables]]                                       |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Variable Naming Conventions\|Qlik Variable Naming Conventions]]                                 |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Variables\|Qlik Variables]]                                                                     |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Variables - ErrorMode\|Qlik Variables - ErrorMode]]                                             |
 
 %% DATAVIEW_PUBLISHER: end %%

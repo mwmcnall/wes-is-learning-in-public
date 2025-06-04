@@ -16,7 +16,7 @@ SORT file.name
 
 | File                                                               |
 | ------------------------------------------------------------------ |
-| [[Resources/Qlik/Qlik Inline Loading.md\|Qlik Inline Loading]]     |
-| [[Resources/Qlik/Qlik Loops - For Loop.md\|Qlik Loops - For Loop]] |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Inline Loading\|Qlik Inline Loading]]     |
+| [[LearningInPublic/Resources/Professional/Qlik/Qlik Loops - For Loop\|Qlik Loops - For Loop]] |
 
 %% DATAVIEW_PUBLISHER: end %%

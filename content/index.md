@@ -2,10 +2,11 @@
 tags:
   - Obsidian
 ---
-This vault stores all notes related to Wes' Educational YouTube resources. This is built off:
+This is Wes McNall's Learning in Public Vault, this includes:
 - A slice of my work Obsidian notes
+- A slice of my personal Obsidian
 - Resources used for YouTube videos
-- The scripts / Slides from the YouTube videos
+- The scripts / Slides from YouTube videos
 
 # Vault Structure
 
@@ -24,3 +25,4 @@ If you are new to Obsidian and unsure what [Community Plugins](https://help.obsi
 This vault uses the following Community Plugins:
 - Advanced Slides
 - Dataview
+- [Dataview Publisher](https://github.com/udus122/dataview-publisher) works incredibly well to help publish dataview queries

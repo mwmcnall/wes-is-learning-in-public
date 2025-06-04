@@ -12,31 +12,27 @@ TutorialID: WES_0003
 url: 
 draft: "true"
 ---
-TODO:
-- [ ] Talk about INCLUDE with Qlik
-
----
-
 # When to Use Subroutines in Qlik
 
 note: Hi hello and happy time zone, my name is Wes, and welcome to the how's the whys and the when to use Subroutines in Qlik.
 
 ---
 ## Introduction
-
+<i class="fas fa-scroll"></i>
 This Lesson covers:
 - How subroutines work in Qlik and their basic syntax
-- Some practical use cases 
+- Some practical use cases <i class="fas fa-briefcase"></i>
+- Side-Notes <i class="far fa-sticky-note"></i>
+	- Subroutine Documentation
+	- INCLUDE
 
-- [ ] Look up emojis to use here
-
-note:  [Read Lesson] If you find yourself re-using code within multiple sections of your app or sharing code between multiple apps, then subroutines are the next dart we should throw at the board, I'll show you how to not hit the wall with them
+note:  [Read Lesson] If you find yourself re-using code within multiple sections of your app or sharing code between multiple apps, then subroutines are the next dart we should throw at the board. I'll show you how to not hit the wall with them, let's get started
 
 ---
 
 ## What Are Subroutines in Qlik?
 
-[Qlik Subroutine Documentation](https://help.qlik.com/en-US/qlikview/May2024/Subsystems/Client/Content/QV_QlikView/Scripting/ScriptControlStatements/Sub.htm#)
+[Qlik Subroutine Documentation](https://help.qlik.com/en-US/sense/November2024/Subsystems/Hub/Content/Sense_Hub/Scripting/ScriptControlStatements/Sub.htm)
 
 Basic Syntax:
 
@@ -58,7 +54,7 @@ note: In Qlik, a subroutine is a named block of script that can be called from e
 - Must be defined before they are called
 - Can access and modify global variables
 - Don't directly return values
-	- Can set global variables as "return values"
+	- Can set global variables to act as "return values"
 - Can contain almost any valid Qlik script code
 
 note: Subroutines have plenty of wonderful characteristics [Read list]
@@ -66,7 +62,7 @@ note: Subroutines have plenty of wonderful characteristics [Read list]
 ---
 # WHY do we care?
 
-[[Qlik Subroutines|Subroutine]]s:
+[[_Areas/Qlik/Qlik Subroutines|Subroutine]]s:
 - Keep your code DRY
 	- [[DRY - Don't Repeat Yourself]]
 - Solve a problem ONCE
@@ -91,7 +87,7 @@ END SUB
 CALL AddTimestamp;
 ```
 
-note: This is a simple example of possibilities, we can add a timestamp wherever we want in our code. With this subroutine defined, we can add timestamps throughout our script with a single line of code
+note: This is a simple example of possibilities, we can add a timestamp wherever we want in our code. With this subroutine defined, we can add timestamps throughout our script with a single line of code. [Qlik, RECORDING BREAK]
 
 ---
 
@@ -100,14 +96,6 @@ note: This is a simple example of possibilities, we can add a timestamp wherever
 
 ```
 SUB LoadRegionYearData(mRegion, mYear)
-	/*
-	Loads Region Year Data
-	
-	Args:
-	- mRegion: A region, North, South, East, or West
-	- mYear: A Year in the format of yyyy
-	*/
-
 	// Construct filename
 	LET vFileName = '$(mRegion)_$(mYear).csv';
 	TRACE Processing file: $(vFileName);
@@ -119,7 +107,7 @@ SUB LoadRegionYearData(mRegion, mYear)
 			Product,
 			Amount,
 			'$(mRegion)' AS Region,
-			$(mYear) AS Year,
+			$(mYear) AS Year
 		FROM [lib://Data/$(vFileName)]
 		(txt, embedded labels, delimiter is ',');
 		
@@ -131,7 +119,7 @@ SUB LoadRegionYearData(mRegion, mYear)
 END SUB
 ```
 
-note: Obsidian Advanced slides doesn't love when I'm code-verbose so let's take this over to [Qlik, RECORDING BREAK]. We can take a problem where nested for loops could be the solution and abstract some elements. Subroutines, like all code, are infinitely customizable, but having a controlled space for code that we may want debug, re-use, easily share, easily document; all these are skills that make us more desirable as developers than we already are.
+note: [Slides] Obsidian Advanced slides doesn't love when I'm code-verbose so let's take this over to [Qlik]. We can take a problem where nested for loops could be the solution and abstract some elements. Subroutines, like all code, are infinitely customizable, but having a controlled space for code that we may want debug, re-use, easily share, easily document; all these are skills that make us more desirable as developers than we already are.
 
 ---
 
@@ -155,7 +143,7 @@ LET vYear = 2022;
 CALL LoadRegionYearData(vRegion, vYear);  
 ```
 
-note: So let's play around with this, a new toy in our toolbox needs some mileage. So close your eyes, imagine you're at a corporate meeting with lots of people in suits who stare at excel files and emails about excel files all day, and you tell them you can easily process all their business reports Instead of writing similar loops multiple times, we can abstract this into a subroutine: If we need to update the logic we only update logic in a single location, the subroutine, and all calls to it will use this updated logic. Isn't that neat [Run Code]
+note: So let's play around with this, a new toy in our toolbox needs some mileage. So close your eyes, imagine you're at a corporate meeting with lots of people in suits who stare at excel files and emails about excel files all day, and you tell them you can easily process all their business reports Instead of writing similar loops multiple times, we can abstract this into a subroutine: If we need to update the logic we only update logic in a single location, the subroutine, and all calls to it will use this updated logic. Isn't that neat [Run Code, Pause recording]
 
 ---
 
@@ -173,7 +161,7 @@ LOAD * INLINE [
 ];
 ```
 
-note: [Slides] Let's load up some test data to play around with another subroutine feature we can implement. While Qlik subroutines don't have formal return values like functions in other languages, we can simulate this functionality using Qlik's global variable scope. Let's create a subroutine that performs calculations and "returns" the results through global variables
+note: [Start Recording, Slides] Let's load up some test data to play around with another subroutine feature we can implement. While Qlik subroutines don't have formal return values like functions in other languages, we can simulate this functionality using Qlik's global variable scope. Let's create a subroutine that performs calculations and "returns" the results through global variables
 
 ---
 
@@ -182,27 +170,44 @@ note: [Slides] Let's load up some test data to play around with another subrouti
 ```
 // Define a subroutine to calculate sales metrics
 SUB CalculateSalesMetrics
-    // Clear any previous return values
-    SET vTotalSales = 0;
-    SET vAvgSales = 0;
-    SET vMaxSale = 0;
+/*
+	Assumes SalesData is a table in memory
+    
+    Returns:
+    - vTotalSales
+    - vAvgSales
+    - vMaxSale
+    - vStatus
+*/
+    
     SET vStatus = 'Failed';
     
-    // Check if we have data to process
     IF NoOfRows('SalesData') > 0 THEN
-        // Calculate metrics
-        LET vTotalSales = Sum(Sales);
-        LET vAvgSales = Avg(Sales);
-        LET vMaxSale = Max(Sales);
-        LET vStatus = 'Success';
+    
+      // Summary table of statistics. No GROUP BY so overall
+      Agg:
+      Load
+        SUM(Sales) AS totalSales,
+        Avg(Sales) AS avgSales,
+        Max(Sales) AS maxSales
+      RESIDENT SalesData;
+
+      // Calculate metrics
+      LET vTotalSales = PEEK('totalSales',0,'Agg');
+      LET vAvgSales = PEEK('avgSales',0,'Agg');
+      LET vMaxSale = PEEK('maxSales',0,'Agg');
+      SET vStatus = 'Success';
+
+      // Clean up table now that we're done with it
+      DROP TABLE Agg;
+      
     ENDIF
     
     // These variables are now available after the subroutine call
 END SUB
-
 ```
 
-note: [Qlik, RECORDING BREAK] We're going to write a subroutine SO full of good practices. The end goal of this subroutine is to have a number of different metrics that we could want to know about all of our sales. We need to correctly handle whether or not there is sales data, and then define those data aggregations
+note: [Qlik] We're going to write a subroutine SO full of good practices. The end goal of this subroutine is to have a number of different metrics that we could want to know about all of our sales. We need to correctly handle whether or not there is sales data, and then define those data aggregations [Code]
 
 ---
 
@@ -232,7 +237,7 @@ note: This pattern effectively simulates return values from our subroutine. It's
 
 ```
 // Define a subroutine to standardize date fields
-SUB StandardizeDateFields(vTableName, vDateField)
+SUB StandardizeDateFields(vTableName, vDateField, vOriginalFormat)
     // Temporary table name
     LET vTempTable = '$(vTableName)_Temp';
     
@@ -240,7 +245,7 @@ SUB StandardizeDateFields(vTableName, vDateField)
     [$(vTempTable)]:
     LOAD
         *,
-        Date($(vDateField), 'YYYY-MM-DD') AS StandardDate
+        Date(Date#($(vDateField), '$(vOriginalFormat)'), 'YYYY-MM-DD') AS StandardDate
     RESIDENT [$(vTableName)];
     
     // Drop the original table
@@ -252,14 +257,28 @@ SUB StandardizeDateFields(vTableName, vDateField)
     // Set a return value - count of processed rows
     LET vProcessedRows = NoOfRows('$(vTableName)');
 END SUB
+```
 
-// Load some sample tables with different date formats
+note: [Slides] We can abstract data transformation logic that may needed to be applied to multiple tables. We can create a subroutine to standardize date formats across these many tables, which can be done **without** copy-pasting code [Qlik, RECORDING BREAK] So let's code up a standardization subroutine for multiple possible tables
+
+---
+
+## 1.4b
+
+```
 Sales:
 LOAD * INLINE [
     OrderID, OrderDate, Amount
     1001, 01/15/2023, 1500
     1002, 01/28/2023, 2300
 ];
+
+// Standardize dates in both tables
+LET vTableName = 'Sales';
+LET vDateField = 'OrderDate';
+LET vOriginalFormat = 'MM/dd/yyyy';
+CALL StandardizeDateFields;
+TRACE Processed $(vProcessedRows) rows in Sales table;
 
 Purchases:
 LOAD * INLINE [
@@ -268,27 +287,50 @@ LOAD * INLINE [
     2002, 2023.01.22, 4200
 ];
 
-// Standardize dates in both tables
-LET vTableName = 'Sales';
-LET vDateField = 'OrderDate';
-CALL StandardizeDateFields;
-TRACE Processed $(vProcessedRows) rows in Sales table;
-
 LET vTableName = 'Purchases';
 LET vDateField = 'PurchaseDate';
+LET vOriginalFormat = 'yyyy.MM.dd';
 CALL StandardizeDateFields;
 TRACE Processed $(vProcessedRows) rows in Purchases table;
 ```
 
-note: [Slides] We can abstract data transformation logic that may needed to be applied to multiple tables. We can create a subroutine to standardize date formats across tables, which can be done without copy-pasting code [Qlik, RECORDING BREAK]
+note: Now that our subroutine exists let's get some text data here to ensure that we can test that our subroutine works as expected [Run, Recording break]
 
 ---
 
 ## S-1 Subroutine Documentation
 
-- [ ] Create subroutine documentation for example subroutines within this video, type them out for the video
+```
+// 1.2a
+/*
+	Loads Region Year Data
+	
+	Args:
+	- mRegion: A region, North, South, East, or West
+	- mYear: A Year in the format of yyyy
+*/
+/*
+	Arguments:
+    - vTableName - Name of a table, assumed to be in memory
+    - vDateField - Name of date field in table to standardize
+    - vOriginalFormat - Current format of vDateField
+    Return value:
+    - vProcessedRows - Number of rows processed for the table
+*/
+```
 
 note: As developers we hold so much knowledge inside of us, it is our duty to share this internal dialogue with others. For they can learn our assumptions, the input we assumed our subroutine would take when we designed it, and the output we assumed it would return if given the correct input. The style for your docstring isn't as important as your consistency that you use for all your subroutines in your code. Remember, documentation isn't just for current you and current co-workers, it's for future you.
+
+---
+
+## S-2 INCLUDE
+
+```
+$(Include=subroutines.txt);
+$(Must_Include=subroutines.txt);
+```
+
+note: [[Qlik Keywords - Include|Include]] is a keyword that can be used within the [[LearningInPublic/Resources/Professional/Qlik/Qlik Data Load Editor|Data Load Editor]] which allows you to abstract a bunch of code into a file that can be imported to not only one app, but to multiple apps. On runtime Qlik will take whatever is within that file and place it within the section of the script that called the INCLUDE
 
 ---
 ## Conclusion

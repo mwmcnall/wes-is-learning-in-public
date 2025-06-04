@@ -68,7 +68,7 @@ FOR vLoop = 1 TO 3
 NEXT
 ```
 
-note: Side-note about [[Qlik Dollar-Sign-Expansion|Dollar-Sign-Expansion]]. SWITCH. It allows you to reference the content of a variable rather than the variable name itself. It's done by surrounding a variable with parentheses and putting a dollar-sign in front. This first example here won't result in any dynamic output, we can step over to Qlik and run this. SWITCH. RUN CODE 
+note: Side-note about [[_Areas/Qlik/Qlik Dollar-Sign-Expansion|Dollar-Sign-Expansion]]. SWITCH. It allows you to reference the content of a variable rather than the variable name itself. It's done by surrounding a variable with parentheses and putting a dollar-sign in front. This first example here won't result in any dynamic output, we can step over to Qlik and run this. SWITCH. RUN CODE 
 
 ---
 ## S.1.2 - SIDE-NOTE
@@ -87,7 +87,7 @@ FOR vLoop = 1 TO 3
 NEXT
 ```
 
-note: Remember that dollar-sign expansion happens at script runtime before the statement is executed. Even Qlik doesn't know the value of the variable until runtime. **SHOWCASE [[Qlik Data Load Editor#Debugging|DEUBG MODE]]**
+note: Remember that dollar-sign expansion happens at script runtime before the statement is executed. Even Qlik doesn't know the value of the variable until runtime. **SHOWCASE [[_Areas/Qlik/Qlik Data Load Editor#Debugging|DEUBG MODE]]**
 
 ---
 ## 1.2 - For Loop Using Variables 
@@ -181,7 +181,7 @@ Violet
 ];
 ```
 
-note: SWITCH. [[Qlik Inline Loading|Qlik INLINE Tables]] are a quick and easy way to store data and process it. Let's bring this on over into Qlik. SWITCH
+note: SWITCH. [[_Areas/Qlik/Qlik Inline Loading|Qlik INLINE Tables]] are a quick and easy way to store data and process it. Let's bring this on over into Qlik. SWITCH
 
 ---
 

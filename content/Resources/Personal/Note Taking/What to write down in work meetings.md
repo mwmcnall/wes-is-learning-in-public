@@ -23,3 +23,5 @@ tags:
 		- Pros / Cons
 	- The mindset of why we approached a decision is likely to stay similar and affect other future decisions
 	- But [[The Note Vaccuum]] is real, these aren't helpful with context and experience
+
+Do they interrupt the pace and take away more value then they add? I think on paper yes, but in reality sometimes it's the only way I can get a meeting member to respond or talk to me. As in, they don't answer their messages or emails, so I need a voice call to get a check-in

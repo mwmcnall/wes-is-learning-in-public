@@ -14,5 +14,9 @@ SORT file.name
 ```
 %%
 
+| File                                                                             |
+| -------------------------------------------------------------------------------- |
+| [[Resources/Personal/Books/How to Take Smart Notes.md\|How to Take Smart Notes]] |
+
 %% DATAVIEW_PUBLISHER: end %%
 

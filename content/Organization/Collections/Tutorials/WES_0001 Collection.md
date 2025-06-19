@@ -14,12 +14,12 @@ SORT file.name
 ```
 %%
 
-| File                                                                         |
-| ---------------------------------------------------------------------------- |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Dollar-Sign-Expansion\|Qlik Dollar-Sign-Expansion]] |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Inline Loading\|Qlik Inline Loading]]               |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Loops\|Qlik Loops]]                                 |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Loops - For Loop\|Qlik Loops - For Loop]]           |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Variables\|Qlik Variables]]                         |
+| File                                                                                      |
+| ----------------------------------------------------------------------------------------- |
+| [[Resources/Professional/Qlik/Qlik Dollar-Sign-Expansion.md\|Qlik Dollar-Sign-Expansion]] |
+| [[Resources/Professional/Qlik/Qlik Inline Loading.md\|Qlik Inline Loading]]               |
+| [[Resources/Professional/Qlik/Qlik Loops.md\|Qlik Loops]]                                 |
+| [[Resources/Professional/Qlik/Qlik Loops - For Loop.md\|Qlik Loops - For Loop]]           |
+| [[Resources/Professional/Qlik/Qlik Variables.md\|Qlik Variables]]                         |
 
 %% DATAVIEW_PUBLISHER: end %%

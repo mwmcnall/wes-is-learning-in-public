@@ -11,10 +11,10 @@ TABLE from #Qlik/Subroutine/Category/Table
 ```
 %%
 
-| File                                                                                                     |
-| -------------------------------------------------------------------------------------------------------- |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Write To Log File\|Qlik Subroutine - Write To Log File]]           |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Get Table Column Names\|Qlik Subroutine - Get Table Column Names]] |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Check Log File Exists\|Qlik Subroutine - Check Log File Exists]]   |
+| File                                                                                                                  |
+| --------------------------------------------------------------------------------------------------------------------- |
+| [[Resources/Professional/Qlik/Qlik Subroutine - Write To Log File.md\|Qlik Subroutine - Write To Log File]]           |
+| [[Resources/Professional/Qlik/Qlik Subroutine - Get Table Column Names.md\|Qlik Subroutine - Get Table Column Names]] |
+| [[Resources/Professional/Qlik/Qlik Subroutine - Check Log File Exists.md\|Qlik Subroutine - Check Log File Exists]]   |
 
 %% DATAVIEW_PUBLISHER: end %%

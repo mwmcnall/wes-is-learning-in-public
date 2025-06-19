@@ -10,8 +10,8 @@ TABLE file.name AS "FILE" from #Qlik/Subroutine/Category/DatesTime
 ```
 %%
 
-| File                                                                                                                     | FILE                                             |
-| ------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------ |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Fiscal Year Fiscal Period Loop\|Qlik Subroutine - Fiscal Year Fiscal Period Loop]] | Qlik Subroutine - Fiscal Year Fiscal Period Loop |
+| File                                                                                                                                  | FILE                                             |
+| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
+| [[Resources/Professional/Qlik/Qlik Subroutine - Fiscal Year Fiscal Period Loop.md\|Qlik Subroutine - Fiscal Year Fiscal Period Loop]] | Qlik Subroutine - Fiscal Year Fiscal Period Loop |
 
 %% DATAVIEW_PUBLISHER: end %%

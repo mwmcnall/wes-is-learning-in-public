@@ -13,13 +13,13 @@ SORT file.name
 ```
 %%
 
-| File                                                                                                                     |
-| ------------------------------------------------------------------------------------------------------------------------ |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Assert\|Qlik Subroutine - Assert]]                                                 |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Check Log File Exists\|Qlik Subroutine - Check Log File Exists]]                   |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Fiscal Year Fiscal Period Loop\|Qlik Subroutine - Fiscal Year Fiscal Period Loop]] |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Get Table Column Names\|Qlik Subroutine - Get Table Column Names]]                 |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Recent Fiscal Period\|Qlik Subroutine - Recent Fiscal Period]]                     |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine - Write To Log File\|Qlik Subroutine - Write To Log File]]                           |
+| File                                                                                                                                  |
+| ------------------------------------------------------------------------------------------------------------------------------------- |
+| [[Resources/Professional/Qlik/Qlik Subroutine - Assert.md\|Qlik Subroutine - Assert]]                                                 |
+| [[Resources/Professional/Qlik/Qlik Subroutine - Check Log File Exists.md\|Qlik Subroutine - Check Log File Exists]]                   |
+| [[Resources/Professional/Qlik/Qlik Subroutine - Fiscal Year Fiscal Period Loop.md\|Qlik Subroutine - Fiscal Year Fiscal Period Loop]] |
+| [[Resources/Professional/Qlik/Qlik Subroutine - Get Table Column Names.md\|Qlik Subroutine - Get Table Column Names]]                 |
+| [[Resources/Professional/Qlik/Qlik Subroutine - Recent Fiscal Period.md\|Qlik Subroutine - Recent Fiscal Period]]                     |
+| [[Resources/Professional/Qlik/Qlik Subroutine - Write To Log File.md\|Qlik Subroutine - Write To Log File]]                           |
 
 %% DATAVIEW_PUBLISHER: end %%

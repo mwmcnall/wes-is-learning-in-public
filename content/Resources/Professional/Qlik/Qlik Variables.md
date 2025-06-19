@@ -14,13 +14,13 @@ SORT file.name
 ```
 %%
 
-| File                                                                                     |
-| ---------------------------------------------------------------------------------------- |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Dollar-Sign-Expansion\|Qlik Dollar-Sign-Expansion]]             |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Error Variables\|Qlik Error Variables]]                         |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Value Handling Variables\|Qlik Value Handling Variables]]       |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Variable Naming Conventions\|Qlik Variable Naming Conventions]] |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Variables - ErrorMode\|Qlik Variables - ErrorMode]]             |
+| File                                                                                                  |
+| ----------------------------------------------------------------------------------------------------- |
+| [[Resources/Professional/Qlik/Qlik Dollar-Sign-Expansion.md\|Qlik Dollar-Sign-Expansion]]             |
+| [[Resources/Professional/Qlik/Qlik Error Variables.md\|Qlik Error Variables]]                         |
+| [[Resources/Professional/Qlik/Qlik Value Handling Variables.md\|Qlik Value Handling Variables]]       |
+| [[Resources/Professional/Qlik/Qlik Variable Naming Conventions.md\|Qlik Variable Naming Conventions]] |
+| [[Resources/Professional/Qlik/Qlik Variables - ErrorMode.md\|Qlik Variables - ErrorMode]]             |
 
 %% DATAVIEW_PUBLISHER: end %%
 

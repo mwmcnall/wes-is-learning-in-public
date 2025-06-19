@@ -9,8 +9,7 @@ aliases:
   - When to use Subroutines
   - WES_0003
 TutorialID: WES_0003
-url: 
-draft: "true"
+url:
 ---
 # When to Use Subroutines in Qlik
 
@@ -96,26 +95,26 @@ note: This is a simple example of possibilities, we can add a timestamp wherever
 
 ```
 SUB LoadRegionYearData(mRegion, mYear)
-	// Construct filename
-	LET vFileName = '$(mRegion)_$(mYear).csv';
-	TRACE Processing file: $(vFileName);
-	
-	IF FileSize('lib://Data/$(vFileName)') > 0 THEN
-		[$(mRegion)_$(mYear)]:
-		LOAD
-			Date,
-			Product,
-			Amount,
-			'$(mRegion)' AS Region,
-			$(mYear) AS Year
-		FROM [lib://Data/$(vFileName)]
-		(txt, embedded labels, delimiter is ',');
-		
-		TRACE Loaded $(NoOfRows('$(mRegion)_$(mYear)')) rows;
-	ELSE
-		TRACE File $(vFileName) not found, skipping...;
-	ENDIF
-	
+    // Construct filename
+    LET vFileName = '$(mRegion)_$(mYear).csv';
+    TRACE Processing file: $(vFileName);
+    
+    IF FileSize('lib://Data/$(vFileName)') > 0 THEN
+        [$(mRegion)_$(mYear)]:
+        LOAD
+            Date,
+            Product,
+            Amount,
+            '$(mRegion)' AS Region,
+            $(mYear) AS Year
+        FROM [lib://Data/$(vFileName)]
+        (txt, embedded labels, delimiter is ',');
+        
+        TRACE Loaded $(NoOfRows($(mRegion)_$(mYear))) rows;
+    ELSE
+        TRACE File $(vFileName) not found, skipping...;
+    ENDIF
+    
 END SUB
 ```
 
@@ -309,6 +308,7 @@ note: Now that our subroutine exists let's get some text data here to ensure tha
 	- mRegion: A region, North, South, East, or West
 	- mYear: A Year in the format of yyyy
 */
+// 1.4a
 /*
 	Arguments:
     - vTableName - Name of a table, assumed to be in memory
@@ -329,7 +329,7 @@ note: As developers we hold so much knowledge inside of us, it is our duty to sh
 $(Include=subroutines.txt);
 $(Must_Include=subroutines.txt);
 ```
-
+![[WES_003_INCLUDE.png]]
 note: [[Qlik Keywords - Include|Include]] is a keyword that can be used within the [[LearningInPublic/Resources/Professional/Qlik/Qlik Data Load Editor|Data Load Editor]] which allows you to abstract a bunch of code into a file that can be imported to not only one app, but to multiple apps. On runtime Qlik will take whatever is within that file and place it within the section of the script that called the INCLUDE
 
 ---

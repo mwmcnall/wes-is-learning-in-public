@@ -14,10 +14,10 @@ TABLE from #Qlik/Subroutine/Category/Meta
 ```
 %%
 
-| File                                                                                                             |
-| ---------------------------------------------------------------------------------------------------------------- |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine Category - Table Information\|Qlik Subroutine Category - Table Information]] |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine Category - Fiscal Periods\|Qlik Subroutine Category - Fiscal Periods]]       |
-| [[LearningInPublic/Resources/Professional/Qlik/Qlik Subroutine Category - Dates and Time\|Qlik Subroutine Category - Dates and Time]]       |
+| File                                                                                                                          |
+| ----------------------------------------------------------------------------------------------------------------------------- |
+| [[Resources/Professional/Qlik/Qlik Subroutine Category - Table Information.md\|Qlik Subroutine Category - Table Information]] |
+| [[Resources/Professional/Qlik/Qlik Subroutine Category - Fiscal Periods.md\|Qlik Subroutine Category - Fiscal Periods]]       |
+| [[Resources/Professional/Qlik/Qlik Subroutine Category - Dates and Time.md\|Qlik Subroutine Category - Dates and Time]]       |
 
 %% DATAVIEW_PUBLISHER: end %%

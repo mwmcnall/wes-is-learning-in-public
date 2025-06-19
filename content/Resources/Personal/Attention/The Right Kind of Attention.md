@@ -1,6 +1,7 @@
 ---
 tags:
   - attention_span
+  - flower
 ---
 It's impossible to have a different kind of attention on more than one thing at once. The goal is to separate different tasks as much as possible, by environment, by time, by ritual; whatever it may be. 
 
